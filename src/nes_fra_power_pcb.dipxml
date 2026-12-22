@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Source Type="DipTrace-PCB" Version="5.2.0.1" Units="mm">
+<Library Type="DipTrace-ComponentLibrary" Version="5.2.0.1" Units="mm">
+<Library Type="DipTrace-PatternLibrary" Version="5.2.0.1" Units="mm">
+<PadStyles/>
+<Patterns/>
+</Library>
+<Components/>
+</Library>
+<Board>
+<BoardOutline>
+<Points>
+<Point X="-32.02" Y="47.5871" Arc="N"/>
+<Point X="21.98" Y="47.5871" Arc="N"/>
+<Point X="22.98" Y="46.5871" Arc="N"/>
+<Point X="22.98" Y="-7.4129" Arc="N"/>
+<Point X="21.98" Y="-8.4129" Arc="N"/>
+<Point X="13.98" Y="-8.4129" Arc="N"/>
+<Point X="13.98" Y="-15.5129" Arc="N"/>
+<Point X="1.98" Y="-15.5129" Arc="N"/>
+<Point X="1.98" Y="-8.4129" Arc="N"/>
+<Point X="-32.02" Y="-8.4129" Arc="N"/>
+<Point X="-33.02" Y="-7.4129" Arc="N"/>
+<Point X="-33.02" Y="46.5871" Arc="N"/>
+</Points>
+</BoardOutline>
+<Panel Type="V-Scoring" Columns="1" Rows="1" ColumnSpacing="2.4" RowSpacing="2.4" PanelizeSingle="N" RailShow="N" RailLeft="0" RailRight="0" RailTop="0" RailBottom="0" LeftGap="7.2" RightGap="7.2" TopGap="7.2" BottomGap="7.2" TabWidth="13.5" TabRadius="3.6" TabStep="225" HoleDiam="2.4" HoleStep="3.6" HoleInset="0.03" HoleKeepout="3" TabsDone="N" CombinedRadius="3.6" KeepMaterial="N" BorderTabs="0"/>
+<SheetSettings>
+<DisplayTitles>N</DisplayTitles>
+<DisplaySheet>N</DisplaySheet>
+<Xpos>6.3217</Xpos>
+<Ypos>32.178</Ypos>
+<Scale>266.2</Scale>
+<SheetWidth>297</SheetWidth>
+<SheetHeight>210</SheetHeight>
+<LeftMargin>20</LeftMargin>
+<TopMargin>5</TopMargin>
+<RightMargin>5</RightMargin>
+<BottomMargin>5</BottomMargin>
+<BorderZones>
+<Visible>N</Visible>
+<HorzZones>4</HorzZones>
+<VertZones>4</VertZones>
+<Standard>0</Standard>
+<FontName>Tahoma</FontName>
+<FontSize>10</FontSize>
+<FontLineWidth>-2</FontLineWidth>
+<Border>N</Border>
+<HorzBorderSize>5</HorzBorderSize>
+<VertBorderSize>5</VertBorderSize>
+</BorderZones>
+</SheetSettings>
+<Settings>
+<Markings>
+<CompRotate>Y</CompRotate>
+<FontVector>Y</FontVector>
+<FontName>Tahoma</FontName>
+<FontSize>3</FontSize>
+<FontWidth>-2</FontWidth>
+<FontScale>1</FontScale>
+<RefDesGlobal SilkShow="Show" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+<NameGlobal SilkShow="Hide" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+<ValueGlobal SilkShow="Hide" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+<PatternGlobal SilkShow="Hide" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+<ManufacturerGlobal SilkShow="Hide" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+<DatasheetGlobal SilkShow="Hide" SilkAlign="Auto" AssyShow="Hide" AssyAlign="Auto"/>
+</Markings>
+<Grid>
+<Visible>Y</Visible>
+<Snap>Y</Snap>
+<Size>0.1588</Size>
+<YSize>0.1587</YSize>
+<YIdentical>N</YIdentical>
+</Grid>
+<Origin>
+<Visible>Y</Visible>
+<AxisColor>16711680</AxisColor>
+<X>-33.02</X>
+<Y>-8.4129</Y>
+</Origin>
+<Assembly>
+<Pads>N</Pads>
+<Silk>N</Silk>
+<CompBorders>N</CompBorders>
+<BoardOutline>N</BoardOutline>
+</Assembly>
+<LayerDisplayMode>Contrast</LayerDisplayMode>
+<EditInactiveLayer>N</EditInactiveLayer>
+<LineWidth>
+<Silk>0.12</Silk>
+<Table>0.25</Table>
+<Titles>0.25</Titles>
+<BoardOutline>0.12</BoardOutline>
+<Assembly>0.12</Assembly>
+<CompOutline>0.05</CompOutline>
+<Courtyard>0.05</Courtyard>
+</LineWidth>
+<Routing>
+<Router>Shape</Router>
+<TraceWidth>0.5</TraceWidth>
+<TraceClearance>0.3</TraceClearance>
+<BoardClearance>1</BoardClearance>
+<ViaSize>1</ViaSize>
+<ViaHole>0.3</ViaHole>
+<FanoutLength>0.3387</FanoutLength>
+</Routing>
+<StackLength>N</StackLength>
+<SignalDelayLength>N</SignalDelayLength>
+<SolderMaskSwell>0.05</SolderMaskSwell>
+<PasteMaskShrink>0.05</PasteMaskShrink>
+<ShowCompFiducials>N</ShowCompFiducials>
+<LayerPanel TopAssy="Y" TopMask="Y" TopPaste="Y" BotAssy="Y" BotMask="Y" BotPaste="Y" TopTerminals="Y" BotTerminals="Y" TopCourtyard="Y" BotCourtyard="Y" TopOutline="Y" BotOutline="Y" TopDimensions="Y" BotDimensions="Y"/>
+<RelatedSchem>
+<Path></Path>
+<Var></Var>
+</RelatedSchem>
+<TopComponentLock>N</TopComponentLock>
+<BottomComponentLock>N</BottomComponentLock>
+<LockNetStructure>N</LockNetStructure>
+<FlipTextAuto>Y</FlipTextAuto>
+<JumperLayer>Silk</JumperLayer>
+<ProjectDir>E:\src\github\BatkoDron\nes_fra_power_pcb\src</ProjectDir>
+</Settings>
+<ProjectLibs Sorted="N"/>
+<CopperLayers>
+<Lay Id="0" Type="Signal" PlanePad="By Pads" PlaneRing="0.2" Color="11206655">
+<Name>Верхний</Name>
+</Lay>
+<Lay Id="1" Type="Signal" PlanePad="By Pads" PlaneRing="0.2" Color="11206655">
+<Name>Нижний</Name>
+</Lay>
+</CopperLayers>
+<LayerStackName>2 Layers Default Stackup</LayerStackName>
+<LayerStackItems>
+<LayerStackItem Lay="-1">
+<Material Type="Dielectric" VariableThickness="Y" Thickness="0.01" Constant="3.5" TraceWidth="0">
+<Name>Solder Resist</Name>
+</Material>
+</LayerStackItem>
+<LayerStackItem Lay="0">
+<Material Type="Conductor" VariableThickness="N" Thickness="0.0348" Constant="0" TraceWidth="0.2">
+<Name>Copper 1 Oz</Name>
+</Material>
+</LayerStackItem>
+<LayerStackItem Lay="-1">
+<Material Type="Dielectric" VariableThickness="Y" Thickness="1.5" Constant="4.6" TraceWidth="0">
+<Name>FR-4</Name>
+</Material>
+</LayerStackItem>
+<LayerStackItem Lay="1">
+<Material Type="Conductor" VariableThickness="N" Thickness="0.0348" Constant="0" TraceWidth="0.2">
+<Name>Copper 1 Oz</Name>
+</Material>
+</LayerStackItem>
+<LayerStackItem Lay="-1">
+<Material Type="Dielectric" VariableThickness="Y" Thickness="0.01" Constant="3.5" TraceWidth="0">
+<Name>Solder Resist</Name>
+</Material>
+</LayerStackItem>
+</LayerStackItems>
+<ViaStyles>
+<ViaStyle Id="0" Size="1" HoleSize="0.3">
+<Name>Default</Name>
+</ViaStyle>
+</ViaStyles>
+<NetClasses>
+<NetClass Id="0" UpdateId="0" Type="Normal" AllLayers="Y" CheckLength="N" AllVias="Y" PerformDRC="N" Phase="2" Phase_ErrorLength="5" LengthDelta="2.54" MaxUncoupledLength="10" Tolerance="2">
+<Name>Default</Name>
+<LayProperties>
+<LayProperty Width="0.5" MinWidth="0.01" MaxWidth="100" Clearance="0.3">
+<ClearanceDetails/>
+</LayProperty>
+</LayProperties>
+<Autorouting RoutePriority="N" PriorityValue="1" RouteMaxVias="N" MaxViasValue="10000" RouteMaxIncorrectWay="N" MaxIncorrectWayValue="30000" RouteAllLayers="Y"/>
+</NetClass>
+</NetClasses>
+<ClassToClass Enabled="N"/>
+<DRC AllLayers="Y" CheckClearance="Y" CheckSize="N" CheckJumpers="N" CheckCopperPours="Y" CheckClassToClass="Y" CheckSilk="N" CheckLength="Y" CheckKeepouts="N" CheckSameNet="N" CheckSameComponentPads="Y" CheckCourtyard="N" SilkClearance="0.12">
+<ShowList>Y</ShowList>
+<RealTimeMode>0</RealTimeMode>
+<DRCDone>N</DRCDone>
+<LayClearances>
+<LayClearance Lay="0" SameTraceToTrace="0" SameSmdToVia="0" SameSmdToPad="0" SameSmdToSmd="0">
+<ClearanceDetails TraceToTrace="0.1523" TraceToVia="0.1523" TraceToPad="0.1523" TraceToSmd="0.1523" TraceToCopper="0.1523" TraceToDrill="0.1523" TraceToBoard="0.635" ViaToVia="0.1523" ViaToPad="0.1523" ViaToSmd="0.1523" ViaToCopper="0.1523" ViaToDrill="0.1523" ViaToBoard="0.635" PadToPad="0.1523" PadToSmd="0.1523" PadToCopper="0.1523" PadToDrill="0.1523" PadToBoard="0.635" SmdToSmd="0.1523" SmdToCopper="0.1523" SmdToDrill="0.1523" SmdToBoard="0.635" CopperToCopper="0.1523" CopperToDrill="0.1523" CopperToBoard="0.635" DrillToDrill="0.1523" DrillToBoard="0.635"/>
+</LayClearance>
+</LayClearances>
+<LaySizes>
+<LaySize Lay="0" MinTrace="0.203" MinDrill="0.3047" MinRing="0.127" MaxRing="50.8333" MaxPlatedHole="5.08" MaxNonPlatedHole="5.08"/>
+</LaySizes>
+</DRC>
+<ConnectivityCheck Traces="Y" Shapes="Y" CopperPours="Y"/>
+<MainLengthRule Type="By User" Delta="2.54" AnyError="N" NetClass="-1">
+<Name></Name>
+</MainLengthRule>
+<Ratlines/>
+<Nets/>
+<DifferentialPairs/>
+<CopperPours>
+<CopperPour Id="0" NetId="-1" Lay="1" Priority="0" Poured="Y" Type="Solid" Clearance="0.33" UseNetClearance="N" BoardClearance="0.2" LineWidth="0.635" LineSpacing="0.635" MinimumArea="5" Spoke="Direct" SpokeWidth="0.33" ViaDirect="N" SMD_Separate="Y" SMD_Spoke="4 spoke" SMD_SpokeWidth="0.33" RatlineMode="Automaticaly" SnapToBoard="N" IslandRegion="Y" IslandInternal="N" IslandConnection="Y" RegionsDone="Y">
+<Points>
+<Point X="-31.9372" Y="47.3871"/>
+<Point X="21.8972" Y="47.3871"/>
+<Point X="22.78" Y="46.5043"/>
+<Point X="22.78" Y="-7.33"/>
+<Point X="21.8972" Y="-8.2129"/>
+<Point X="13.78" Y="-8.2129"/>
+<Point X="13.78" Y="-15.3129"/>
+<Point X="2.18" Y="-15.3129"/>
+<Point X="2.18" Y="-8.2129"/>
+<Point X="-31.9372" Y="-8.2129"/>
+<Point X="-32.82" Y="-7.33"/>
+<Point X="-32.82" Y="46.5043"/>
+</Points>
+</CopperPour>
+</CopperPours>
+<Shapes/>
+</Board>
+</Source>
